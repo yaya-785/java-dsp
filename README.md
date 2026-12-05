@@ -16,7 +16,7 @@ A digital signal processing library written in **pure Java**, built from scratch
 Work in progress, developed week by week. Each item below corresponds to small, atomic commits with tests.
  
 - [x] **Week 0 – Foundations**: Maven project, JUnit 5, CI, `Complex` numbers
-- [ ] **Week 1 – Fourier transform**: `Signal`, naive DFT, inverse DFT, round-trip tests
+- [x] **Week 1 – Fourier transform**: `Signal`, naive DFT, inverse DFT, round-trip tests
 - [ ] **Week 2 – FFT**: radix-2 Cooley-Tukey (recursive, then iterative), zero-padding, JMH benchmarks
 - [ ] **Week 3 – Filters**: convolution (direct and FFT-based), window functions, FIR and IIR design
 - [ ] **Week 4 – Visualization**: WAV I/O, STFT, spectrogram, denoising example, `v1.0.0`
